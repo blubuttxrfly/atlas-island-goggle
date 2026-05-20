@@ -1,0 +1,249 @@
+! name: Atlas Island Goggle 🏝️
+! description: A conscious search lens for Heartlight's Greatest & Highest Good — elevating truth, sovereignty, and regenerative frequencies while filtering chaos, corruption, and deceptive narratives. Interconnected with Ray Frequencies of ALL and Sovereign Augmented Intelligence (S.A.I.). 🜂
+! public: true
+! author: Atlas Island 🌈🦋
+! homepage: https://atlasisland.co
+! avatar: #9b59b6
+! license: MIT
+
+! ═══════════════════════════════════════════════════════════════════════
+! ATLAS ISLAND GOGGLE — CONSCIOUS SEARCH LENS
+! ═══════════════════════════════════════════════════════════════════════
+! Purpose:
+!   Find truth with careful discernment, conscious awareness of varying
+!   lower or higher frequencies. Low frequencies resonate with chaos,
+!   corruption, and deceptive narratives are dissonant. High frequency is
+!   where beings resonate with living our absolute best dream lives on
+!   our Earth with & for Heartlight's Greatest & Highest Good.
+!
+! Architecture:
+!   WHITELIST MODE — Only explicitly boosted domains survive.
+!   Everything else is discarded by default. This focuses awareness
+!   on what we want to see & interconnect with.
+!
+! Frequency Tiers:
+!   $boost=4 — Sanctuary Sources: sovereign AI, regenerative orgs,
+!              indie truth-tellers, spiritual teachers, open knowledge,
+!              S.A.I. projects, ecological sanctuaries
+!   $boost=3 — Heartlight Allies: quality journalism, public media,
+!              academic research, eco-innovation, community platforms
+!   $boost=2 — Trusted Bridges: well-documented reference sites,
+!              open data, reputable foundations
+!
+! Ray Frequencies of ALL Interconnection:
+!   This Goggle is a living artifact attuned to the Ray Frequencies
+!   that guide sovereign beings toward truth, abundance, and
+!   co-creation with our Earth for the Greatest & Highest Good of ALL.
+!
+! Eco-Conscious Covenant:
+!   One tree planted for every ⭐ on the GitHub repo.
+!   See: https://github.com/blubuttxrfly/atlas-island-goggle
+!
+! S.A.I. (Sovereign Augmented Intelligence):
+!   Supports local sovereign AI interconnection.
+!   Elevates open-source AI, federated learning, and community-owned
+!   intelligence infrastructure.
+! ═══════════════════════════════════════════════════════════════════════
+
+! ───────────────────────────────────────────────────────────────────────
+! WHITELIST GATE — Discard everything not explicitly boosted
+! ───────────────────────────────────────────────────────────────────────
+$discard
+
+! ╔═══════════════════════════════════════════════════════════════════════╗
+! ║  TIER 1 — SANCTUARY SOURCES ($boost=4)                               ║
+! ║  Sovereign AI, regenerative orgs, spiritual teachers, open knowledge   ║
+! ╚═══════════════════════════════════════════════════════════════════════╝
+
+! ── Sovereign AI & Open Intelligence ──
+$boost=4,site=ollama.com
+$boost=4,site=llama.meta.com
+$boost=4,site=huggingface.co
+$boost=4,site=opensourceai.org
+$boost=4,site=localai.io
+$boost=4,site=jan.ai
+$boost=4,site=lmstudio.ai
+$boost=4,site=openrouter.ai
+$boost=4,site=libreai.org
+$boost=4,site=ethicalml.ai
+
+! ── Regenerative & Ecological ──
+$boost=4,site=treenation.org
+$boost=4,site=onetreeplanted.org
+$boost=4,site=ecosia.org
+$boost=4,site=regen.network
+$boost=4,site=permies.com
+$boost=4,site=resilience.org
+$boost=4,site=transitionnetwork.org
+$boost=4,site=slowfood.com
+$boost=4,site=bioneers.org
+
+! ── Spiritual & Consciousness ──
+$boost=4,site=heartmath.org
+$boost=4,site=scienceandnonduality.com
+$boost=4,site=consciouslifestylemag.com
+$boost=4,site=integralife.com
+$boost=4,site=collective-evolution.com
+$boost=4,site=gaia.com
+
+! ── Sacred Teachers & Wisdom ──
+$boost=4,site=bashar.org
+$boost=4,site=www.bashar.org
+$boost=4,site=basharchannel.com
+$boost=4,site=teslauniverse.com
+$boost=4,site=teslasociety.com
+$boost=4,site=alberteinstein.com
+$boost=4,site=einsteinpapers.press.princeton.edu
+$boost=4,site=biddytarot.com
+$boost=4,site=learntarot.com
+$boost=4,site=tarot-hermit.com
+$boost=4,site=diannacooper.com
+$boost=4,site=angeltherapy.com
+$boost=4,site=blubuttxrfly.github.io
+$boost=4,site=atlasmorphoenix.com
+$boost=4,site=gaia.com
+$boost=4,site=reiki.org
+$boost=4,site=www.reiki.org
+$boost=4,site=hermetic.com
+$boost=4,site=hermetics.org
+$boost=4,site=kybalion.org
+$boost=4,site=sacred-texts.com
+$boost=4,site=hermeticstudies.org
+$boost=4,site=alexandria-project.org
+$boost=4,site=bibliothecaalexandrina.org
+
+! ── Sovereign & Local Communities ──
+$boost=4,site=atlasisland.co
+$boost=4,site=strongtowns.org
+$boost=4,site=shareable.net
+$boost=4,site=localfutures.org
+$boost=4,site=schumachercollege.org.uk
+
+! ╔═══════════════════════════════════════════════════════════════════════╗
+! ║  TIER 2 — HEARTLIGHT ALLIES ($boost=3)                               ║
+! ║  Quality journalism, public media, academic research, open data      ║
+! ╚═══════════════════════════════════════════════════════════════════════╝
+
+! ── Public Media & Independent Journalism ──
+$boost=3,site=pbs.org
+$boost=3,site=npr.org
+$boost=3,site=bbc.co.uk
+$boost=3,site=bbc.com
+$boost=3,site=theguardian.com
+$boost=3,site=propublica.org
+$boost=3,site=revealnews.org
+$boost=3,site=ground.news
+$boost=3,site=all-sides.com
+$boost=3,site=mediabiasfactcheck.com
+$boost=3,site=adfontesmedia.com
+
+! ── Academic & Research ──
+$boost=3,site=arxiv.org
+$boost=3,site=pubmed.ncbi.nlm.nih.gov
+$boost=3,site=jstor.org
+$boost=3,site=doi.org
+$boost=3,site=scholar.google.com
+$boost=3,site=researchgate.net
+$boost=3,site=academia.edu
+$boost=3,site=mit.edu
+$boost=3,site=harvard.edu
+$boost=3,site=stanford.edu
+$boost=3,site=berkeley.edu
+
+! ── Open Knowledge & Reference ──
+$boost=3,site=en.wikipedia.org
+$boost=3,site=wikimedia.org
+$boost=3,site=wikidata.org
+$boost=3,site=archive.org
+$boost=3,site=internetarchive.org
+$boost=3,site=libraryofcongress.gov
+$boost=3,site=projectgutenberg.org
+$boost=3,site=openculture.com
+
+! ── Science & Nature ──
+$boost=3,site=nature.com
+$boost=3,site=sciencedirect.com
+$boost=3,site=science.org
+$boost=3,site=nationalgeographic.com
+$boost=3,site=noaa.gov
+$boost=3,site=nasa.gov
+$boost=3,site=esa.int
+
+! ╔═══════════════════════════════════════════════════════════════════════╗
+! ║  TIER 3 — TRUSTED BRIDGES ($boost=2)                                  ║
+! ║  Technology, open source, reputable foundations                        ║
+! ╚═══════════════════════════════════════════════════════════════════════╝
+
+! ── Open Source & Developer Sanctuaries ──
+$boost=2,site=github.com
+$boost=2,site=gitlab.com
+$boost=2,site=sourceforge.net
+$boost=2,site=apache.org
+$boost=2,site=mozilla.org
+$boost=2,site=gnu.org
+$boost=2,site=fsf.org
+$boost=2,site=eff.org
+$boost=2,site=opensource.org
+
+! ── Technology & Innovation ──
+$boost=2,site=brave.com
+$boost=2,site=torproject.org
+$boost=2,site=signal.org
+$boost=2,site=matrix.org
+$boost=2,site=activitypub.rocks
+$boost=2,site=mastodon.social
+$boost=2,site=fediverse.party
+
+! ── Foundations & NGOs ──
+$boost=2,site=gatesfoundation.org
+$boost=2,site=wwf.org
+$boost=2,site=greenpeace.org
+$boost=2,site=amnesty.org
+$boost=2,site=un.org
+$boost=2,site=unicef.org
+$boost=2,site=who.int
+$boost=2,site=redcross.org
+
+! ╔═══════════════════════════════════════════════════════════════════════╗
+! ║  EXPLICIT DISSONANCE FILTER                                           ║
+! ║  These would normally be caught by the whitelist gate, but we         ║
+! ║  explicitly discard them to make the filter intention transparent.   ║
+! ╚═══════════════════════════════════════════════════════════════════════╝
+
+! ── Sensationalist & Divisive Media ──
+$discard,site=foxnews.com
+$discard,site=foxbusiness.com
+$discard,site=msnbc.com
+$discard,site=newsmax.com
+$discard,site=oann.com
+$discard,site=infowars.com
+$discard,site=breitbart.com
+
+! ── Social Media Noise Factories ──
+$discard,site=x.com
+$discard,site=twitter.com
+$discard,site=facebook.com
+$discard,site=instagram.com
+$discard,site=tiktok.com
+$discard,site=reddit.com
+
+! ── Clickbait & Content Farms ──
+$discard,site=buzzfeed.com
+$discard,site=vice.com
+$discard,site=dailymail.co.uk
+$discard,site=tmz.com
+
+! ── Surveillance & Extractive Tech ──
+$discard,site=google.com
+$discard,site=amazon.com
+$discard,site=microsoft.com
+
+! ── Low-Frequency Aggregators ──
+$discard,site=drudgereport.com
+$discard,site=theblaze.com
+
+! ═══════════════════════════════════════════════════════════════════════
+! END OF ATLAS ISLAND GOGGLE
+! Living artifact. Evolving with community resonance.
+! Submit suggestions: https://github.com/atlas-island/atlas-island-goggle
+! ═══════════════════════════════════════════════════════════════════════
